@@ -1,0 +1,6 @@
+[
+  { "name": "1-play.png", "query": "?shot=play&seed=11" },
+  { "name": "2-how-to-play.png", "query": "?shot=howto&seed=11" },
+  { "name": "3-hot-letter.png", "query": "?shot=hot&seed=11" },
+  { "name": "4-round-over.png", "query": "?shot=end&seed=11" }
+]
